@@ -1,0 +1,9 @@
+[project]
+name = "rp2-betsy"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain[openai]>=1.5.2",
+    "langgraph>=1.2.25",
+    "python-dotenv>=1.2.4",
+]
